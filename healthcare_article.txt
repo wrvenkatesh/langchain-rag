@@ -1,0 +1,3 @@
+AI in healthcare diagnostics improves early detection, reduces false positives, and helps prioritize tests.
+It enables automated image analysis, predictive risk scoring, and supports clinical decision-making.
+Security and data privacy are critical, and models must be validated clinically.
